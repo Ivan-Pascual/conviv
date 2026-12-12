@@ -1,0 +1,364 @@
+/* Base y tipografía */
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #202720;
+  background: #f5f4ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  background: radial-gradient(circle at 90% 5%,rgba(204,220,193,.38),transparent 28rem),#f5f4ef;
+}
+.contenedor {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 30px 28px 24px;
+}
+/* Cabecera e introducción */
+.cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #dedfd6;
+  padding-bottom: 19px;
+}
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Manrope, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+.marca-icono {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: #253d2d;
+  color: #e5efdc;
+  font-family: Manrope, sans-serif;
+  font-size: 17px;
+  letter-spacing: -.08em;
+}
+.contador {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  color: #6b756a;
+  background: #e8e9df;
+  border-radius: 30px;
+  padding: 7px 11px;
+}
+.intro {
+  padding: 42px 0 30px;
+  max-width: 680px;
+}
+.sobrelinea {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  color: #78836f;
+  margin: 0 0 10px;
+}
+.intro h1 {
+  font-family: Manrope, sans-serif;
+  font-size: clamp(35px,5.5vw,58px);
+  line-height: 1.07;
+  letter-spacing: -.055em;
+  margin: 0;
+  font-weight: 700;
+}
+.intro h1 em {
+  font-style: normal;
+  color: #66805c;
+}
+.bajada {
+  max-width: 540px;
+  color: #687168;
+  line-height: 1.65;
+  font-size: 14px;
+  margin: 16px 0 0;
+}
+/* Distribución de los paneles */
+.paneles {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0,1.1fr);
+  gap: 17px;
+  align-items: start;
+}
+.panel {
+  background: #fffefa;
+  border: 1px solid #e6e5dc;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 8px 26px rgba(37,52,36,.035);
+}
+h2 {
+  font-family: Manrope, sans-serif;
+  font-size: 19px;
+  letter-spacing: -.035em;
+  margin: 0;
+}
+/* Formulario de gastos */
+.formulario-gasto h2 {
+  margin-bottom: 20px;
+}
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 15px;
+}
+.campo label,legend {
+  font-size: 12px;
+  font-weight: 600;
+  color: #485348;
+}
+.campo input,.campo select {
+  width: 100%;
+  height: 44px;
+  border: 1px solid #dfe1d7;
+  border-radius: 9px;
+  background: #fff;
+  padding: 0 12px;
+  color: #202720;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+.campo input:focus,.campo select:focus {
+  border-color: #718d67;
+  box-shadow: 0 0 0 3px rgba(113,141,103,.13);
+}
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 3px 0 18px;
+}
+.checks {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.check-persona {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 10px;
+  border: 1px solid #e2e4dc;
+  border-radius: 8px;
+  font-size: 12px;
+  color: #465046;
+}
+.check-persona input {
+  accent-color: #39583c;
+  width: 14px;
+  height: 14px;
+  margin: 0;
+}
+.formulario-gasto button {
+  width: 100%;
+  height: 45px;
+  border: 0;
+  border-radius: 9px;
+  background: #294632;
+  color: #fff;
+  font: 600 13px 'DM Sans',sans-serif;
+  cursor: pointer;
+  transition: background .15s;
+}
+.formulario-gasto button:hover {
+  background: #3a6045;
+}
+.formulario-gasto button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+.formulario-gasto button span {
+  margin-left: 5px;
+}
+/* Resumen de saldos */
+.titulo-seccion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+.titulo-seccion .sobrelinea {
+  margin-bottom: 6px;
+}
+.titulo-seccion h2 {
+  font-size: 18px;
+}
+.contador {
+  white-space: nowrap;
+  letter-spacing: 0;
+  font-size: 10px;
+  padding: 6px 9px;
+}
+.lista-saldos {
+  border-top: 1px solid #ecece5;
+}
+.saldo-persona {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 13px 0;
+  border-bottom: 1px solid #ecece5;
+}
+.persona-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+}
+.persona-info strong {
+  font-size: 13px;
+}
+.persona-info small,.lista-gastos small {
+  font-size: 11px;
+  color: #8a9187;
+}
+.cantidad {
+  font-size: 14px;
+  font-family: Manrope, sans-serif;
+}
+.positivo {
+  color: #38754a;
+}
+.negativo {
+  color: #b15c4c;
+}
+.neutro {
+  color: #64748b;
+}
+.nota-saldos {
+  font-size: 10px;
+  color: #92988f;
+  line-height: 1.5;
+  padding-top: 13px;
+}
+/* Historial de movimientos */
+.historial {
+  margin-top: 17px;
+}
+.vacio {
+  border: 1px dashed #dfe1d7;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  color: #707a6d;
+}
+.vacio-icono {
+  display: grid;
+  place-items: center;
+  margin: 0 auto 9px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #edf0e7;
+  color: #58704f;
+  font-size: 19px;
+}
+.vacio p {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0 0 5px;
+}
+.vacio small {
+  font-size: 11px;
+  color: #90978c;
+}
+.lista-gastos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid #ecece5;
+}
+.lista-gastos li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #ecece5;
+  font-size: 13px;
+}
+.lista-gastos li div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+/* Pie de página y mensajes */
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 22px 2px 0;
+  color: #969b91;
+  font-size: 10px;
+}
+footer span:first-child {
+  font-weight: 800;
+  letter-spacing: .13em;
+  color: #697365;
+}
+.error,.aviso {
+  font-size: 12px;
+  color: #a33e32;
+  background: #fff0ed;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 0 0 14px;
+}
+.aviso {
+  color: #805b20;
+  background: #fff6df;
+}
+.aviso-guardado {
+  margin-bottom: 15px;
+}
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 720px) {
+  .contenedor {
+    padding: 20px 16px;
+  }
+  .intro {
+    padding: 34px 0 24px;
+  }
+  .paneles {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+  .panel {
+    padding: 20px;
+  }
+  .historial {
+    margin-top: 13px;
+  }
+  .titulo-seccion h2 {
+    font-size: 17px;
+  }
+  footer {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+@media (max-width: 380px) {
+  .intro h1 {
+    font-size: 34px;
+  }
+  .panel {
+    padding: 17px;
+  }
+}
